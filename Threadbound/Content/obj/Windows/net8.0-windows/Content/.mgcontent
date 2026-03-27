@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>Windows</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/bg.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/bg2.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/charSprite.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/Elowena.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/ElowenaSprite.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/ElowenaSpriteDead.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/Game Background 6.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/MenuFont.spritefont</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/NewElowenaSprite.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/Platform 4.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/Platform 8.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/testtile.png</File>
+    <File>C:/Users/Axel.2MAGE/Desktop/ThreadboundGame/Threadbound/Content/Witch.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

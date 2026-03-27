@@ -1,0 +1,39 @@
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Threadbound.exe
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Threadbound.deps.json
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Threadbound.runtimeconfig.json
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Threadbound.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Threadbound.pdb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\MonoGame.Framework.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\SharpDX.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\SharpDX.Direct2D1.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\SharpDX.Direct3D11.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\SharpDX.Direct3D9.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\SharpDX.DXGI.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\SharpDX.Mathematics.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\SharpDX.MediaFoundation.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\SharpDX.XAudio2.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\SharpDX.XInput.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\Threadbound.csproj.AssemblyReference.cache
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\Threadbound.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\Threadbound.AssemblyInfoInputs.cache
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\Threadbound.AssemblyInfo.cs
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\Threadbound.csproj.CoreCompileInputs.cache
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\Threadbo.9A8A4D53.Up2Date
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\Threadbound.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\refint\Threadbound.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\Threadbound.pdb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\Threadbound.genruntimeconfig.cache
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\obj\Debug\net8.0-windows\ref\Threadbound.dll
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\Game Background 6.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\charSprite.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\Platform 8.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\Platform 4.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\Elowena.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\Witch.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\ElowenaSprite.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\bg.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\bg2.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\ElowenaSpriteDead.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\NewElowenaSprite.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\testtile.xnb
+C:\Users\Axel.2MAGE\Desktop\ThreadboundGame\Threadbound\bin\Debug\net8.0-windows\Content\MenuFont.xnb
